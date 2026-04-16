@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+data/raw/*.csv
+data/processed/*.csv
+*.db
+.DS_Store
+.ipynb_checkpoints/
